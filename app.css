@@ -29,10 +29,16 @@ body {
 }
 
 .header h1 {
-    margin: 0 0 1rem 0;
+    margin: 0 0 0.25rem 0;
     font-size: 1.5rem;
     font-weight: 600;
     letter-spacing: -0.02em;
+}
+
+.current-datetime {
+    margin: 0 0 1rem 0;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.55);
 }
 
 .add-form {
@@ -148,6 +154,13 @@ body {
 .task-delete:hover {
     background: rgba(233, 69, 96, 0.5);
     color: #fff;
+}
+
+.task-datetime {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.45);
+    flex-shrink: 0;
+    white-space: nowrap;
 }
 
 .task-list:empty::after {
